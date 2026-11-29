@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1022,
+  "structure": "umbrella",
+  "slug": "retainingwallsunshinecoast-113",
+  "project": "retaining-walls-sunshine-coast-pros-and-cons-f9f812acd4a03e0df1",
+  "parent_t1_ref": "retainingwallsunshinecoast-156",
+  "node_role": "feeder",
+  "money_target": "retainingwallsunshinecoast.au",
+  "primary_kw": "retaining walls sunshine coast pros and cons",
+  "intended_url": "https://sitesau.github.io/retainingwallsunshinecoast-113/",
+  "tier": "T2",
+  "writeback_nonce": "b10d6aa253de7783",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/retaining-walls-sunshine-coast-checklist-4c958ccb1453dfcec87a0f/",
+      "anchor": "the main guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "generic"
+    }
+  ]
+}
